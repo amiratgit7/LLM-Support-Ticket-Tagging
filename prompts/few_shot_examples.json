@@ -1,0 +1,22 @@
+[
+  {
+    "text": "My card was charged but the payment page showed an error and my order didn't go through.",
+    "tags": ["Billing & Payment", "Bug & Technical Issue", "Cancellation & Refund"]
+  },
+  {
+    "text": "I can't get into my account — the password reset email never arrives.",
+    "tags": ["Login & Account Access", "Bug & Technical Issue", "How-To Question"]
+  },
+  {
+    "text": "Could you add a way to bulk-delete old records? Doing it one by one is painful.",
+    "tags": ["Feature Request", "How-To Question", "General Feedback"]
+  },
+  {
+    "text": "I want to cancel my plan because the app keeps crashing and I've lost trust in it.",
+    "tags": ["Cancellation & Refund", "Bug & Technical Issue", "General Feedback"]
+  },
+  {
+    "text": "Where do I find the tracking number for the order I placed yesterday?",
+    "tags": ["Shipping & Delivery", "How-To Question", "Billing & Payment"]
+  }
+]

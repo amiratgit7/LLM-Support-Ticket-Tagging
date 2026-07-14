@@ -1,0 +1,999 @@
+{
+  "backend": "offline",
+  "model": "keyword-offline",
+  "categories": [
+    "Billing & Payment",
+    "Login & Account Access",
+    "Bug & Technical Issue",
+    "Feature Request",
+    "How-To Question",
+    "Cancellation & Refund",
+    "Shipping & Delivery",
+    "General Feedback"
+  ],
+  "top_k": 3,
+  "metrics": {
+    "zero_shot": {
+      "n": 48,
+      "top1_accuracy": 0.8541666666666666,
+      "top3_accuracy": 0.9375,
+      "precision_macro": 0.9125,
+      "recall_macro": 0.8541666666666667,
+      "f1_macro": 0.8674242424242424
+    },
+    "few_shot": {
+      "n": 48,
+      "top1_accuracy": 0.8541666666666666,
+      "top3_accuracy": 0.9375,
+      "precision_macro": 0.9125,
+      "recall_macro": 0.8541666666666667,
+      "f1_macro": 0.8674242424242424
+    }
+  },
+  "predictions": {
+    "zero_shot": [
+      {
+        "ticket_id": 1,
+        "text": "I was charged twice for my subscription this month. Can you refund the duplicate charge?",
+        "gold": "Billing & Payment",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Cancellation & Refund",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 2,
+        "text": "My credit card was declined but the amount still shows as pending on my statement.",
+        "gold": "Billing & Payment",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 3,
+        "text": "Why did my monthly bill increase from $9 to $19 without any notice?",
+        "gold": "Billing & Payment",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 4,
+        "text": "I need an itemized invoice for my last three payments for expense reporting.",
+        "gold": "Billing & Payment",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 5,
+        "text": "The promo code SAVE20 did not apply the discount at checkout and I paid full price.",
+        "gold": "Billing & Payment",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 6,
+        "text": "Can I switch from monthly to annual billing to get the discounted rate?",
+        "gold": "Billing & Payment",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 7,
+        "text": "I can't log in \u2014 it keeps saying my password is incorrect even after I reset it.",
+        "gold": "Login & Account Access",
+        "predicted_top3": [
+          "Login & Account Access",
+          "Billing & Payment",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 8,
+        "text": "I'm locked out of my account after too many failed login attempts. Please help.",
+        "gold": "Login & Account Access",
+        "predicted_top3": [
+          "Login & Account Access",
+          "Billing & Payment",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 9,
+        "text": "The two-factor authentication code never arrives on my phone so I can't sign in.",
+        "gold": "Login & Account Access",
+        "predicted_top3": [
+          "Login & Account Access",
+          "Shipping & Delivery",
+          "Billing & Payment"
+        ]
+      },
+      {
+        "ticket_id": 10,
+        "text": "I forgot which email I used to register and can't recover my account.",
+        "gold": "Login & Account Access",
+        "predicted_top3": [
+          "Login & Account Access",
+          "Billing & Payment",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 11,
+        "text": "Every time I try to sign in with Google it redirects me to a blank page.",
+        "gold": "Login & Account Access",
+        "predicted_top3": [
+          "Login & Account Access",
+          "Billing & Payment",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 12,
+        "text": "My account was suddenly logged out on all devices and won't let me back in.",
+        "gold": "Login & Account Access",
+        "predicted_top3": [
+          "Login & Account Access",
+          "Billing & Payment",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 13,
+        "text": "The app crashes immediately every time I open it on my Android phone.",
+        "gold": "Bug & Technical Issue",
+        "predicted_top3": [
+          "Bug & Technical Issue",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 14,
+        "text": "When I click Export, the page freezes and I get a 500 server error.",
+        "gold": "Bug & Technical Issue",
+        "predicted_top3": [
+          "Bug & Technical Issue",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 15,
+        "text": "The dashboard charts are not loading \u2014 they just show a spinning wheel forever.",
+        "gold": "Bug & Technical Issue",
+        "predicted_top3": [
+          "Bug & Technical Issue",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 16,
+        "text": "Uploading a file over 10MB fails with an 'unexpected error' message every time.",
+        "gold": "Bug & Technical Issue",
+        "predicted_top3": [
+          "Bug & Technical Issue",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 17,
+        "text": "The search function returns no results even for items I know exist.",
+        "gold": "Bug & Technical Issue",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 18,
+        "text": "Notifications are duplicated \u2014 I receive the same alert five or six times.",
+        "gold": "Bug & Technical Issue",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 19,
+        "text": "It would be great if you could add a dark mode option to the mobile app.",
+        "gold": "Feature Request",
+        "predicted_top3": [
+          "Feature Request",
+          "General Feedback",
+          "Billing & Payment"
+        ]
+      },
+      {
+        "ticket_id": 20,
+        "text": "Please consider supporting CSV export in addition to the current PDF export.",
+        "gold": "Feature Request",
+        "predicted_top3": [
+          "Feature Request",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 21,
+        "text": "Can you add the ability to schedule reports to be emailed weekly?",
+        "gold": "Feature Request",
+        "predicted_top3": [
+          "Feature Request",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 22,
+        "text": "I'd love an integration with Slack so I can get alerts in my team channel.",
+        "gold": "Feature Request",
+        "predicted_top3": [
+          "Feature Request",
+          "General Feedback",
+          "Billing & Payment"
+        ]
+      },
+      {
+        "ticket_id": 23,
+        "text": "It would help a lot to have keyboard shortcuts for the most common actions.",
+        "gold": "Feature Request",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 24,
+        "text": "Any chance of adding multi-language support for the interface in the future?",
+        "gold": "Feature Request",
+        "predicted_top3": [
+          "Feature Request",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 25,
+        "text": "How do I change my notification preferences in the settings menu?",
+        "gold": "How-To Question",
+        "predicted_top3": [
+          "How-To Question",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 26,
+        "text": "Where can I find the option to invite teammates to my workspace?",
+        "gold": "How-To Question",
+        "predicted_top3": [
+          "How-To Question",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 27,
+        "text": "What is the correct way to reset my dashboard layout to the default?",
+        "gold": "How-To Question",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 28,
+        "text": "How can I export my data so I can import it into another tool?",
+        "gold": "How-To Question",
+        "predicted_top3": [
+          "How-To Question",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 29,
+        "text": "Can you explain how to set up recurring tasks step by step?",
+        "gold": "How-To Question",
+        "predicted_top3": [
+          "How-To Question",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 30,
+        "text": "I'm not sure how to connect my calendar \u2014 is there a guide for that?",
+        "gold": "How-To Question",
+        "predicted_top3": [
+          "How-To Question",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 31,
+        "text": "I want to cancel my subscription and stop being billed going forward.",
+        "gold": "Cancellation & Refund",
+        "predicted_top3": [
+          "Cancellation & Refund",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 32,
+        "text": "Please cancel my plan and refund me for the unused portion of this month.",
+        "gold": "Cancellation & Refund",
+        "predicted_top3": [
+          "Cancellation & Refund",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 33,
+        "text": "I signed up by mistake and would like a full refund within the trial period.",
+        "gold": "Cancellation & Refund",
+        "predicted_top3": [
+          "Cancellation & Refund",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 34,
+        "text": "How do I downgrade to the free plan and cancel my paid subscription?",
+        "gold": "Cancellation & Refund",
+        "predicted_top3": [
+          "Cancellation & Refund",
+          "How-To Question",
+          "Billing & Payment"
+        ]
+      },
+      {
+        "ticket_id": 35,
+        "text": "I was billed after cancelling last week \u2014 I need that charge refunded.",
+        "gold": "Cancellation & Refund",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Cancellation & Refund",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 36,
+        "text": "I'm not satisfied with the product and want to cancel and get my money back.",
+        "gold": "Cancellation & Refund",
+        "predicted_top3": [
+          "Cancellation & Refund",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 37,
+        "text": "My order was supposed to arrive three days ago but the tracking hasn't updated.",
+        "gold": "Shipping & Delivery",
+        "predicted_top3": [
+          "Shipping & Delivery",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 38,
+        "text": "The package I received was damaged in transit \u2014 one item is broken.",
+        "gold": "Shipping & Delivery",
+        "predicted_top3": [
+          "Bug & Technical Issue",
+          "Shipping & Delivery",
+          "Billing & Payment"
+        ]
+      },
+      {
+        "ticket_id": 39,
+        "text": "I entered the wrong shipping address \u2014 can you redirect the delivery?",
+        "gold": "Shipping & Delivery",
+        "predicted_top3": [
+          "Shipping & Delivery",
+          "Feature Request",
+          "Billing & Payment"
+        ]
+      },
+      {
+        "ticket_id": 40,
+        "text": "Do you ship internationally, and how long does delivery usually take?",
+        "gold": "Shipping & Delivery",
+        "predicted_top3": [
+          "Shipping & Delivery",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 41,
+        "text": "My tracking number says delivered but I never received the package.",
+        "gold": "Shipping & Delivery",
+        "predicted_top3": [
+          "Shipping & Delivery",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 42,
+        "text": "Can I upgrade to express shipping for an order I placed an hour ago?",
+        "gold": "Shipping & Delivery",
+        "predicted_top3": [
+          "Shipping & Delivery",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 43,
+        "text": "Just wanted to say your support team was fantastic and very responsive.",
+        "gold": "General Feedback",
+        "predicted_top3": [
+          "General Feedback",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 44,
+        "text": "The recent redesign feels cluttered compared to the old, cleaner layout.",
+        "gold": "General Feedback",
+        "predicted_top3": [
+          "General Feedback",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 45,
+        "text": "Overall I really enjoy the product but the onboarding felt a bit overwhelming.",
+        "gold": "General Feedback",
+        "predicted_top3": [
+          "General Feedback",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 46,
+        "text": "Great app! It has genuinely saved my team hours every week. Keep it up.",
+        "gold": "General Feedback",
+        "predicted_top3": [
+          "General Feedback",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 47,
+        "text": "I think the pricing page could be clearer about what each tier includes.",
+        "gold": "General Feedback",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 48,
+        "text": "The new mobile update is a big improvement \u2014 much faster than before.",
+        "gold": "General Feedback",
+        "predicted_top3": [
+          "General Feedback",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      }
+    ],
+    "few_shot": [
+      {
+        "ticket_id": 1,
+        "text": "I was charged twice for my subscription this month. Can you refund the duplicate charge?",
+        "gold": "Billing & Payment",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Cancellation & Refund",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 2,
+        "text": "My credit card was declined but the amount still shows as pending on my statement.",
+        "gold": "Billing & Payment",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 3,
+        "text": "Why did my monthly bill increase from $9 to $19 without any notice?",
+        "gold": "Billing & Payment",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 4,
+        "text": "I need an itemized invoice for my last three payments for expense reporting.",
+        "gold": "Billing & Payment",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 5,
+        "text": "The promo code SAVE20 did not apply the discount at checkout and I paid full price.",
+        "gold": "Billing & Payment",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 6,
+        "text": "Can I switch from monthly to annual billing to get the discounted rate?",
+        "gold": "Billing & Payment",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 7,
+        "text": "I can't log in \u2014 it keeps saying my password is incorrect even after I reset it.",
+        "gold": "Login & Account Access",
+        "predicted_top3": [
+          "Login & Account Access",
+          "Billing & Payment",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 8,
+        "text": "I'm locked out of my account after too many failed login attempts. Please help.",
+        "gold": "Login & Account Access",
+        "predicted_top3": [
+          "Login & Account Access",
+          "Billing & Payment",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 9,
+        "text": "The two-factor authentication code never arrives on my phone so I can't sign in.",
+        "gold": "Login & Account Access",
+        "predicted_top3": [
+          "Login & Account Access",
+          "Shipping & Delivery",
+          "Billing & Payment"
+        ]
+      },
+      {
+        "ticket_id": 10,
+        "text": "I forgot which email I used to register and can't recover my account.",
+        "gold": "Login & Account Access",
+        "predicted_top3": [
+          "Login & Account Access",
+          "Billing & Payment",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 11,
+        "text": "Every time I try to sign in with Google it redirects me to a blank page.",
+        "gold": "Login & Account Access",
+        "predicted_top3": [
+          "Login & Account Access",
+          "Billing & Payment",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 12,
+        "text": "My account was suddenly logged out on all devices and won't let me back in.",
+        "gold": "Login & Account Access",
+        "predicted_top3": [
+          "Login & Account Access",
+          "Billing & Payment",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 13,
+        "text": "The app crashes immediately every time I open it on my Android phone.",
+        "gold": "Bug & Technical Issue",
+        "predicted_top3": [
+          "Bug & Technical Issue",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 14,
+        "text": "When I click Export, the page freezes and I get a 500 server error.",
+        "gold": "Bug & Technical Issue",
+        "predicted_top3": [
+          "Bug & Technical Issue",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 15,
+        "text": "The dashboard charts are not loading \u2014 they just show a spinning wheel forever.",
+        "gold": "Bug & Technical Issue",
+        "predicted_top3": [
+          "Bug & Technical Issue",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 16,
+        "text": "Uploading a file over 10MB fails with an 'unexpected error' message every time.",
+        "gold": "Bug & Technical Issue",
+        "predicted_top3": [
+          "Bug & Technical Issue",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 17,
+        "text": "The search function returns no results even for items I know exist.",
+        "gold": "Bug & Technical Issue",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 18,
+        "text": "Notifications are duplicated \u2014 I receive the same alert five or six times.",
+        "gold": "Bug & Technical Issue",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 19,
+        "text": "It would be great if you could add a dark mode option to the mobile app.",
+        "gold": "Feature Request",
+        "predicted_top3": [
+          "Feature Request",
+          "General Feedback",
+          "Billing & Payment"
+        ]
+      },
+      {
+        "ticket_id": 20,
+        "text": "Please consider supporting CSV export in addition to the current PDF export.",
+        "gold": "Feature Request",
+        "predicted_top3": [
+          "Feature Request",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 21,
+        "text": "Can you add the ability to schedule reports to be emailed weekly?",
+        "gold": "Feature Request",
+        "predicted_top3": [
+          "Feature Request",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 22,
+        "text": "I'd love an integration with Slack so I can get alerts in my team channel.",
+        "gold": "Feature Request",
+        "predicted_top3": [
+          "Feature Request",
+          "General Feedback",
+          "Billing & Payment"
+        ]
+      },
+      {
+        "ticket_id": 23,
+        "text": "It would help a lot to have keyboard shortcuts for the most common actions.",
+        "gold": "Feature Request",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 24,
+        "text": "Any chance of adding multi-language support for the interface in the future?",
+        "gold": "Feature Request",
+        "predicted_top3": [
+          "Feature Request",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 25,
+        "text": "How do I change my notification preferences in the settings menu?",
+        "gold": "How-To Question",
+        "predicted_top3": [
+          "How-To Question",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 26,
+        "text": "Where can I find the option to invite teammates to my workspace?",
+        "gold": "How-To Question",
+        "predicted_top3": [
+          "How-To Question",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 27,
+        "text": "What is the correct way to reset my dashboard layout to the default?",
+        "gold": "How-To Question",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 28,
+        "text": "How can I export my data so I can import it into another tool?",
+        "gold": "How-To Question",
+        "predicted_top3": [
+          "How-To Question",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 29,
+        "text": "Can you explain how to set up recurring tasks step by step?",
+        "gold": "How-To Question",
+        "predicted_top3": [
+          "How-To Question",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 30,
+        "text": "I'm not sure how to connect my calendar \u2014 is there a guide for that?",
+        "gold": "How-To Question",
+        "predicted_top3": [
+          "How-To Question",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 31,
+        "text": "I want to cancel my subscription and stop being billed going forward.",
+        "gold": "Cancellation & Refund",
+        "predicted_top3": [
+          "Cancellation & Refund",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 32,
+        "text": "Please cancel my plan and refund me for the unused portion of this month.",
+        "gold": "Cancellation & Refund",
+        "predicted_top3": [
+          "Cancellation & Refund",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 33,
+        "text": "I signed up by mistake and would like a full refund within the trial period.",
+        "gold": "Cancellation & Refund",
+        "predicted_top3": [
+          "Cancellation & Refund",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 34,
+        "text": "How do I downgrade to the free plan and cancel my paid subscription?",
+        "gold": "Cancellation & Refund",
+        "predicted_top3": [
+          "Cancellation & Refund",
+          "How-To Question",
+          "Billing & Payment"
+        ]
+      },
+      {
+        "ticket_id": 35,
+        "text": "I was billed after cancelling last week \u2014 I need that charge refunded.",
+        "gold": "Cancellation & Refund",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Cancellation & Refund",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 36,
+        "text": "I'm not satisfied with the product and want to cancel and get my money back.",
+        "gold": "Cancellation & Refund",
+        "predicted_top3": [
+          "Cancellation & Refund",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 37,
+        "text": "My order was supposed to arrive three days ago but the tracking hasn't updated.",
+        "gold": "Shipping & Delivery",
+        "predicted_top3": [
+          "Shipping & Delivery",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 38,
+        "text": "The package I received was damaged in transit \u2014 one item is broken.",
+        "gold": "Shipping & Delivery",
+        "predicted_top3": [
+          "Bug & Technical Issue",
+          "Shipping & Delivery",
+          "Billing & Payment"
+        ]
+      },
+      {
+        "ticket_id": 39,
+        "text": "I entered the wrong shipping address \u2014 can you redirect the delivery?",
+        "gold": "Shipping & Delivery",
+        "predicted_top3": [
+          "Shipping & Delivery",
+          "Feature Request",
+          "Billing & Payment"
+        ]
+      },
+      {
+        "ticket_id": 40,
+        "text": "Do you ship internationally, and how long does delivery usually take?",
+        "gold": "Shipping & Delivery",
+        "predicted_top3": [
+          "Shipping & Delivery",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 41,
+        "text": "My tracking number says delivered but I never received the package.",
+        "gold": "Shipping & Delivery",
+        "predicted_top3": [
+          "Shipping & Delivery",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 42,
+        "text": "Can I upgrade to express shipping for an order I placed an hour ago?",
+        "gold": "Shipping & Delivery",
+        "predicted_top3": [
+          "Shipping & Delivery",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 43,
+        "text": "Just wanted to say your support team was fantastic and very responsive.",
+        "gold": "General Feedback",
+        "predicted_top3": [
+          "General Feedback",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 44,
+        "text": "The recent redesign feels cluttered compared to the old, cleaner layout.",
+        "gold": "General Feedback",
+        "predicted_top3": [
+          "General Feedback",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 45,
+        "text": "Overall I really enjoy the product but the onboarding felt a bit overwhelming.",
+        "gold": "General Feedback",
+        "predicted_top3": [
+          "General Feedback",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 46,
+        "text": "Great app! It has genuinely saved my team hours every week. Keep it up.",
+        "gold": "General Feedback",
+        "predicted_top3": [
+          "General Feedback",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      },
+      {
+        "ticket_id": 47,
+        "text": "I think the pricing page could be clearer about what each tier includes.",
+        "gold": "General Feedback",
+        "predicted_top3": [
+          "Billing & Payment",
+          "Login & Account Access",
+          "Bug & Technical Issue"
+        ]
+      },
+      {
+        "ticket_id": 48,
+        "text": "The new mobile update is a big improvement \u2014 much faster than before.",
+        "gold": "General Feedback",
+        "predicted_top3": [
+          "General Feedback",
+          "Billing & Payment",
+          "Login & Account Access"
+        ]
+      }
+    ]
+  }
+}

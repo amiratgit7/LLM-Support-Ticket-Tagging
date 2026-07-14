@@ -1,0 +1,49 @@
+ticket_id,text,label
+1,"I was charged twice for my subscription this month. Can you refund the duplicate charge?",Billing & Payment
+2,"My credit card was declined but the amount still shows as pending on my statement.",Billing & Payment
+3,"Why did my monthly bill increase from $9 to $19 without any notice?",Billing & Payment
+4,"I need an itemized invoice for my last three payments for expense reporting.",Billing & Payment
+5,"The promo code SAVE20 did not apply the discount at checkout and I paid full price.",Billing & Payment
+6,"Can I switch from monthly to annual billing to get the discounted rate?",Billing & Payment
+7,"I can't log in — it keeps saying my password is incorrect even after I reset it.",Login & Account Access
+8,"I'm locked out of my account after too many failed login attempts. Please help.",Login & Account Access
+9,"The two-factor authentication code never arrives on my phone so I can't sign in.",Login & Account Access
+10,"I forgot which email I used to register and can't recover my account.",Login & Account Access
+11,"Every time I try to sign in with Google it redirects me to a blank page.",Login & Account Access
+12,"My account was suddenly logged out on all devices and won't let me back in.",Login & Account Access
+13,"The app crashes immediately every time I open it on my Android phone.",Bug & Technical Issue
+14,"When I click Export, the page freezes and I get a 500 server error.",Bug & Technical Issue
+15,"The dashboard charts are not loading — they just show a spinning wheel forever.",Bug & Technical Issue
+16,"Uploading a file over 10MB fails with an 'unexpected error' message every time.",Bug & Technical Issue
+17,"The search function returns no results even for items I know exist.",Bug & Technical Issue
+18,"Notifications are duplicated — I receive the same alert five or six times.",Bug & Technical Issue
+19,"It would be great if you could add a dark mode option to the mobile app.",Feature Request
+20,"Please consider supporting CSV export in addition to the current PDF export.",Feature Request
+21,"Can you add the ability to schedule reports to be emailed weekly?",Feature Request
+22,"I'd love an integration with Slack so I can get alerts in my team channel.",Feature Request
+23,"It would help a lot to have keyboard shortcuts for the most common actions.",Feature Request
+24,"Any chance of adding multi-language support for the interface in the future?",Feature Request
+25,"How do I change my notification preferences in the settings menu?",How-To Question
+26,"Where can I find the option to invite teammates to my workspace?",How-To Question
+27,"What is the correct way to reset my dashboard layout to the default?",How-To Question
+28,"How can I export my data so I can import it into another tool?",How-To Question
+29,"Can you explain how to set up recurring tasks step by step?",How-To Question
+30,"I'm not sure how to connect my calendar — is there a guide for that?",How-To Question
+31,"I want to cancel my subscription and stop being billed going forward.",Cancellation & Refund
+32,"Please cancel my plan and refund me for the unused portion of this month.",Cancellation & Refund
+33,"I signed up by mistake and would like a full refund within the trial period.",Cancellation & Refund
+34,"How do I downgrade to the free plan and cancel my paid subscription?",Cancellation & Refund
+35,"I was billed after cancelling last week — I need that charge refunded.",Cancellation & Refund
+36,"I'm not satisfied with the product and want to cancel and get my money back.",Cancellation & Refund
+37,"My order was supposed to arrive three days ago but the tracking hasn't updated.",Shipping & Delivery
+38,"The package I received was damaged in transit — one item is broken.",Shipping & Delivery
+39,"I entered the wrong shipping address — can you redirect the delivery?",Shipping & Delivery
+40,"Do you ship internationally, and how long does delivery usually take?",Shipping & Delivery
+41,"My tracking number says delivered but I never received the package.",Shipping & Delivery
+42,"Can I upgrade to express shipping for an order I placed an hour ago?",Shipping & Delivery
+43,"Just wanted to say your support team was fantastic and very responsive.",General Feedback
+44,"The recent redesign feels cluttered compared to the old, cleaner layout.",General Feedback
+45,"Overall I really enjoy the product but the onboarding felt a bit overwhelming.",General Feedback
+46,"Great app! It has genuinely saved my team hours every week. Keep it up.",General Feedback
+47,"I think the pricing page could be clearer about what each tier includes.",General Feedback
+48,"The new mobile update is a big improvement — much faster than before.",General Feedback
